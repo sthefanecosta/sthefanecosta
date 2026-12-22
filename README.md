@@ -1,139 +1,57 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:161219,100:352331&height=210&text=Sthefane%20Costa&fontColor=F3C4D7&fontSize=46&fontAlignY=43&desc=ESTUDANTE%20%C2%B7%20AN%C3%81LISE%20DE%20DADOS&descSize=14&descAlignY=65" alt="Sthefane Costa — Estudante com foco em Análise de Dados" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:161219,100:352331&height=210&text=Sthefane%20Costa&fontColor=F3C4D7&fontSize=46&fontAlignY=43&desc=AN%C3%81LISE%20DE%20DADOS%20%C2%B7%20POWER%20BI%20%C2%B7%20SQL&descSize=14&descAlignY=65" alt="Sthefane Costa — Análise de Dados" />
 <br />
 <br />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3200&pause=1800&color=DCA0BB&center=true&vCenter=true&width=550&height=45&lines=Entre+planilhas%2C+consultas+e+gr%C3%A1ficos.;Aprendendo+an%C3%A1lise+de+dados+na+pr%C3%A1tica." alt="Aprendendo análise de dados na prática." />
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3200&pause=1800&color=DCA0BB&center=true&vCenter=true&width=620&height=45&lines=Transformo+dados+em+respostas+para+o+neg%C3%B3cio.;Power+BI%2C+SQL+e+an%C3%A1lise+na+pr%C3%A1tica." alt="Transformo dados em respostas para o negócio." />
 <br />
 <br />
-
-<a href="https://github.com/sthefanecosta/portfolio-dados">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-F3C4D7?style=for-the-badge&logo=github&logoColor=161219" alt="Portfólio" />
+<a href="https://sthefanecosta.tech">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-F3C4D7?style=for-the-badge&logo=googlechrome&logoColor=161219" alt="Portfólio" />
 </a>
 <a href="https://www.linkedin.com/in/sthefanecosta/">
-  <img src="https://img.shields.io/badge/LinkedIn-352331?style=for-the-badge" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-352331?style=for-the-badge&logo=linkedin&logoColor=F3C4D7" alt="LinkedIn" />
 </a>
-<a href="https://www.instagram.com/sthefanecs_/">
-  <img src="https://img.shields.io/badge/Instagram-352331?style=for-the-badge&logo=instagram&logoColor=F3C4D7" alt="Instagram" />
+<a href="mailto:sthefanecosta.contato@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-352331?style=for-the-badge&logo=gmail&logoColor=F3C4D7" alt="E-mail" />
 </a>
-
 </div>
-
 <br />
-
-### Olá, sou a Sthefane.
-
-Sou estudante com foco em **Análise de Dados**. Estou construindo minha trajetória na área, estudando e colocando os conceitos em prática.
-
-Meus estudos passam por **Python, SQL, Excel, Power Query e Power BI**, desde a organização dos dados até a análise e a apresentação dos resultados.
-
-Aqui registro o que aprendo e desenvolvo. O portfólio vai crescendo junto com esse processo.
-
+Olá, sou a Sthefane.
+Estudante de Análise e Desenvolvimento de Sistemas e analista de dados em formação, em busca do primeiro estágio em Análise de Dados, preferencialmente remoto.
+Trabalho com Power BI, SQL, Excel e Python/Pandas, do tratamento dos dados no Power Query até a modelagem, as medidas em DAX e a apresentação dos resultados. Meu foco é responder pergunta de negócio, não só montar gráfico bonito.
+Aqui registro projetos reais, com os erros que encontrei no caminho e o que aprendi corrigindo.
 <br />
-
-### Ferramentas em estudo
-
+Projeto em destaque
+Análise de E-commerce Brasileiro — Olist
+Dashboard em Power BI com dados reais de cerca de 100 mil pedidos, de setembro de 2016 a agosto de 2018.
+Faturamento de R$ 13,22 milhões em 96.478 pedidos entregues
+Avaliação de 4,3 no prazo contra 2,3 quando atrasa
+AL com 21,41% de atrasos, contra média de 6,77%
+Cama Mesa Banho liderando avaliações ruins em volume, Moveis Escritorio em percentual
+Ver dashboard · Ver repositório
+<br />
+Ferramentas
 <p>
-  <img src="https://img.shields.io/badge/Python-29212C?style=for-the-badge&logo=python&logoColor=F3C4D7" alt="Python" />
+  <img src="https://img.shields.io/badge/Power%20BI-29212C?style=for-the-badge&logo=powerbi&logoColor=F3C4D7" alt="Power BI" />
   <img src="https://img.shields.io/badge/SQL-29212C?style=for-the-badge&logo=postgresql&logoColor=F3C4D7" alt="SQL" />
-  <img src="https://img.shields.io/badge/%E2%96%A6%20Excel-29212C?style=for-the-badge" alt="Excel" />
-  <img src="https://img.shields.io/badge/%E2%87%84%20Power%20Query-29212C?style=for-the-badge" alt="Power Query" />
-  <img src="https://img.shields.io/badge/%E2%96%A5%20Power%20BI-29212C?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-29212C?style=for-the-badge&logo=microsoftexcel&logoColor=F3C4D7" alt="Excel" />
+  <img src="https://img.shields.io/badge/Python-29212C?style=for-the-badge&logo=python&logoColor=F3C4D7" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-29212C?style=for-the-badge&logo=pandas&logoColor=F3C4D7" alt="Pandas" />
 </p>
-
+Power BI: Power Query, modelagem fato x dimensão, DAX e visualização.
+SQL: consultas, agrupamentos e JOINs em PostgreSQL.
+Em desenvolvimento: Python/Pandas, Excel aplicado e estatística.
 <br />
-
-### Portfólio
-
-<table>
-  <tr>
-    <td>
-      <h3>Meus projetos em dados</h3>
-      <p>Reuni meus projetos em um só lugar para facilitar a navegação. Cada um tem seu próprio repositório, com os arquivos e a documentação.</p>
-      <a href="https://github.com/sthefanecosta/portfolio-dados">
-        <strong>Explorar meu portfólio ↗</strong>
-      </a>
-      <br /><br />
-    </td>
-  </tr>
-</table>
-
+Portfólio
+Todos os projetos, com arquivos e documentação, estão reunidos aqui:
+Explorar meu portfólio ↗ · sthefanecosta.tech
 <br />
-
-### Meu GitHub em movimento
-
-<details>
-<summary><strong>Estatísticas e linguagens</strong></summary>
-
+Vamos conversar?
+Busco oportunidade de estágio em Análise de Dados. Para falar sobre dados, projetos ou vagas, me encontre no LinkedIn ou pelo e-mail sthefanecosta.contato@gmail.com.
 <br />
-
-<p align="center">
-  <img width="450" src="https://github-readme-stats.vercel.app/api?username=sthefanecosta&show_icons=true&hide_rank=true&hide_border=true&bg_color=161219&title_color=F3C4D7&icon_color=DCA0BB&text_color=DDD0D8&border_radius=12&locale=pt-br" alt="Estatísticas de Sthefane Costa no GitHub" />
-</p>
-
-<p align="center">
-  <img width="350" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sthefanecosta&layout=compact&langs_count=6&hide_border=true&bg_color=161219&title_color=F3C4D7&text_color=DDD0D8&border_radius=12&locale=pt-br" alt="Linguagens presentes nos meus repositórios" />
-</p>
-
-<p align="center">
-  <sub>As linguagens refletem os arquivos dos repositórios, não o nível de domínio.</sub>
-</p>
-
-</details>
-
-<details>
-<summary><strong>Sequência de contribuições</strong></summary>
-
-<br />
-
-<p align="center">
-  <img width="495" src="https://streak-stats.demolab.com/?user=sthefanecosta&locale=pt_BR&hide_border=true&background=161219&ring=DCA0BB&fire=F3C4D7&currStreakNum=DDD0D8&sideNums=DDD0D8&currStreakLabel=F3C4D7&sideLabels=DCA0BB&dates=A99BA6&stroke=352331&border_radius=12" alt="Sequência de contribuições de Sthefane Costa" />
-</p>
-
-</details>
-
-<p>
-  <a href="https://github.com/sthefanecosta?tab=overview">
-    Ver meu calendário de contribuições no GitHub ↗
-  </a>
-</p>
-
-<!--
-SNAKE: depois que a Action executar com sucesso, remova SOMENTE
-esta linha de abertura de comentário e a linha de fechamento após </details>.
-
-<details>
-<summary><strong>Uma contribuição de cada vez · Snake</strong></summary>
-
-<br />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sthefanecosta/sthefanecosta/output/github-snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/sthefanecosta/sthefanecosta/output/github-snake.svg" alt="Animação das minhas contribuições no GitHub" />
-  </picture>
-</p>
-
-</details>
--->
-
-<br />
-
-### Vamos conversar?
-
-Para falar sobre estudos, dados ou oportunidades de estágio, me encontre no **[LinkedIn](https://www.linkedin.com/in/sthefanecosta/)**.
-
-Também estou no Instagram: **[@sthefanecs_](https://www.instagram.com/sthefanecs_/)**.
-
-<br />
-
----
 
 <p align="center">
   <strong>Sthefane Costa</strong>
   <br />
-  <sub>Estudando os dados. Registrando o caminho.</sub>
+  <sub>Aprendendo, errando, corrigindo e registrando o caminho.</sub>
 </p>
